@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="92" height="74" viewBox="19 8 92 74" fill="none">
+ <defs>
+  <pattern id="etch" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(31)">
+   <path d="M0 0v3.6" stroke="#39605b" stroke-width=".65" opacity=".4"/>
+  </pattern>
+  <linearGradient id="land" x1="19" y1="0" x2="111" y2="0" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#8e6d00" stop-opacity="0"/><stop offset=".14" stop-color="#8e6d00" stop-opacity=".7"/>
+   <stop offset=".86" stop-color="#8e6d00" stop-opacity=".7"/><stop offset="1" stop-color="#8e6d00" stop-opacity="0"/>
+  </linearGradient>
+ </defs>
+ <path d="M19 77h92" stroke="url(#land)" stroke-width="1.1"/>
+ <g stroke-linecap="round" stroke-linejoin="round">
+   <path d="m25 73 36 5 40-9-34-5z" fill="#c3d8d4"/>
+   <path d="M29 40 57 43v30l-28-5z" fill="#c9e4de" stroke="#325854" stroke-width="1.25"/>
+   <path d="M57 43 80 35v31l-23 7z" fill="#c4ddd5" stroke="#2a514c" stroke-width="1.25"/>
+   <path d="M59 44 78 37v28l-19 6z" fill="url(#etch)"/>
+   <path d="m25 39 16-23 21 28z" fill="#d2f1e4" stroke="#385f5a" stroke-width="1.4"/>
+   <path d="m41 16 26-4 20 24-25 8z" fill="#d1ecdc" stroke="#345b57" stroke-width="1.25"/>
+   <path d="m44 18 22-3 16 20-19 6z" fill="url(#etch)"/>
+   <path d="m24 41 38 5 25-8" stroke="#956f00" stroke-width="1.6"/>
+   <path d="m34 49 10 1v20l-10-2z" fill="#2c4f4e" stroke="#355c57" stroke-width="1.1"/>
+   <path d="m48 49 6 1v8l-6-1z" fill="#527b62"/>
+   <path d="M42 60v2" stroke="#947100"/>
+   <path d="m76 51 17-4 14 3-17 4z" fill="#305f45" stroke="#355c57" stroke-width="1.15"/>
+   <path d="m77 53 13 3 15-4-4 17-10 3-10-3z" fill="#ceecde" stroke="#345b56" stroke-width="1.2"/>
+   <path d="m90 56 1 15 10-3 3-14z" fill="url(#etch)"/>
+   <path d="m78 51-3-6-5-1" stroke="#966f00" stroke-width="1.8"/>
+   <path d="m82 58 6 1" stroke="#947100"/>
+   <circle cx="83" cy="71" r="2.3" fill="#2e4e4d" stroke="#2e5550"/>
+   <circle cx="97" cy="72" r="2.5" fill="#2e4e4d" stroke="#345b56"/>
+ </g>
+</svg>

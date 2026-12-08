@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="86" height="74" viewBox="14 8 86 74" fill="none">
+ <defs>
+  <pattern id="etch" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(31)">
+   <path d="M0 0v3.6" stroke="#bcdbca" stroke-width=".65" opacity=".48"/>
+  </pattern>
+  <linearGradient id="land" x1="14" y1="0" x2="100" y2="0" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#c4ad77" stop-opacity="0"/><stop offset=".14" stop-color="#c4ad77" stop-opacity=".7"/>
+   <stop offset=".86" stop-color="#c4ad77" stop-opacity=".7"/><stop offset="1" stop-color="#c4ad77" stop-opacity="0"/>
+  </linearGradient>
+ </defs>
+ <path d="M14 77h86" stroke="url(#land)" stroke-width="1.1"/>
+ <g stroke-linecap="round" stroke-linejoin="round">
+   
+   <path d="m26 72.5 34 3.6 22-7.4-31-3.4z" fill="#243f3b"/>
+   <path d="M30 44 58 47v28l-28-3z" fill="#355851" stroke="#a7c5b1" stroke-width="1.25"/>
+   <path d="M58 47 74 41.4v28L58 75z" fill="#284840" stroke="#89ae9b" stroke-width="1.25"/>
+   <path d="M60 48.3 72 44.1v24.2l-12 4.2z" fill="url(#etch)"/>
+   <path d="M30 44 58 47 74 41.4 46 38.4z" fill="#4b7465" stroke="#c9d7ba" stroke-width="1.4"/>
+   <path d="m28.6 44.2 30 3.2 16.6-5.8" stroke="#d3b980" stroke-width="1.6"/>
+   <path d="M53.6 42.6v-8a5.4 2.1 0 0 1 10.8 0v8a5.4 2.1 0 0 1-10.8 0z" fill="#1a3938" stroke="#c4cbb0" stroke-width="1.1"/>
+   <ellipse cx="59" cy="34.6" rx="5.4" ry="2.1" fill="#355851" stroke="#c4cbb0" stroke-width="1.1"/>
+   <path d="M53.6 38.6a5.4 2.1 0 0 0 10.8 0" stroke="#89ae9b" stroke-width=".9"/>
+   <path d="m38 53 11 1.2v20.4L38 73.4z" fill="#1a3938" stroke="#c4cbb0" stroke-width="1.1"/>
+   <path d="M46.6 63.6v2.2" stroke="#d5bd85" stroke-width="1.3"/>
+   <path d="m62 51.4 7-2.4v4.6l-7 2.4z" fill="#96b5a1"/>
+   <path d="m35.5 74.2 15 1.6 3.4-1.2-15-1.6z" fill="#749782" stroke="#c3ccb2" stroke-width=".9"/>
+   <path d="M20.5 72.5c-.4-4 .6-7 3.6-9 .8 4-.6 7-3.6 9z" fill="#afcdb5"/>
+   <path d="M22.6 73c1.6-3 3.8-4.6 6.6-4.8-.6 3-2.8 4.6-6.6 4.8z" fill="#afcdb5"/>
+ </g>
+</svg>

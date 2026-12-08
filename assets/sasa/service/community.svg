@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="114" height="74" viewBox="6 8 114 74" fill="none">
+ <defs>
+  <pattern id="etch" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(31)">
+   <path d="M0 0v3.6" stroke="#bcdbca" stroke-width=".65" opacity=".48"/>
+  </pattern>
+  <linearGradient id="land" x1="6" y1="0" x2="120" y2="0" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#c4ad77" stop-opacity="0"/><stop offset=".14" stop-color="#c4ad77" stop-opacity=".7"/>
+   <stop offset=".86" stop-color="#c4ad77" stop-opacity=".7"/><stop offset="1" stop-color="#c4ad77" stop-opacity="0"/>
+  </linearGradient>
+ </defs>
+ <path d="M6 77h114" stroke="url(#land)" stroke-width="1.1"/>
+ <g stroke-linecap="round" stroke-linejoin="round">
+   
+   <path d="M24 67.4c10 6 54 6.4 70-.4-14-5.6-56-5.8-70 .4z" fill="#243f3b"/>
+   <path d="M89 66.4c5 2.4 19 2.4 24 0-5-2.4-19-2.4-24 0z" fill="#243f3b"/>
+   <path d="M18.4 66.6V55" stroke="#a7c5b1" stroke-width="1.3"/>
+   <path d="M18.4 38.6c5.2 0 8.4 4 8.4 8.6s-3.6 8.8-8.4 8.8-8.4-4.2-8.4-8.8 3.2-8.6 8.4-8.6z" fill="#466956" stroke="#c0caa7" stroke-width="1.25"/>
+   <path d="M18.4 38.6c5.2 0 8.4 4 8.4 8.6s-3.6 8.8-8.4 8.8z" fill="url(#etch)"/>
+   <path d="M99.4 64.6V44.8h3.2v19.8z" fill="#5b624c" stroke="#cec59c" stroke-width=".95"/>
+   <path d="M101 19.6c8.4 0 14.6 6.2 14.6 13.6 0 3-1 5.4-3 7.4 1 7.4-5.2 11.6-11.6 11.6S88 48 89 40.6c-2-2-3-4.4-3-7.4 0-7.4 6.4-13.6 15-13.6z" fill="#4b7465" stroke="#c9d7ba" stroke-width="1.4"/>
+   <path d="M101 19.6c8.4 0 14.6 6.2 14.6 13.6 0 3-1 5.4-3 7.4 1 7.4-5.2 11.6-11.6 11.6z" fill="url(#etch)"/>
+   <path d="M93.6 31.4c2.2-3.2 5.4-5 9.6-5.2M95 42.4c3 1.4 6.4 1.6 9.6.4" stroke="#c9d7ba" stroke-width=".95"/>
+   <ellipse cx="57" cy="62" rx="31" ry="8.2" transform="rotate(-3 57 62)" fill="#315a55" stroke="#c6d7bd" stroke-width="1.35"/>
+   <ellipse cx="59" cy="62.4" rx="19" ry="4.4" transform="rotate(-3 59 62.4)" stroke="#8cb4a3" stroke-width=".9"/>
+   <ellipse cx="61" cy="62.6" rx="8.4" ry="1.9" transform="rotate(-3 61 62.6)" stroke="#8cb4a3" stroke-width=".85"/>
+   <path d="M25.4 64.9A31.6 8.8 -3 0 0 88.6 61.5" stroke="#d3b980" stroke-width="1.5"/>
+   <path d="M32 61.4v-8.6M34.6 62.2V51.6M37.2 62.8v-7.4" stroke="#a7c5b1" stroke-width="1.15"/>
+   <path d="M34.6 51.6v-2.6M32 52.8v-2" stroke="#d5bd85" stroke-width="1.6"/>
+ </g>
+</svg>

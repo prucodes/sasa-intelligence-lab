@@ -1,0 +1,555 @@
+{
+  "schemaVersion": 1,
+  "builtAt": "2026-12-08T21:31:24.973Z",
+  "revision": "51d625ea85fb5426019b3a6e001f6ddd690622f2",
+  "workingTreeModified": true,
+  "basePath": "/sasa-intelligence-lab",
+  "note": "Build time is not a source observation or retrieval date. Source periods remain attached to each reading.",
+  "evidenceHash": "3e1686eea74d65d60d80f80a79cf265ebc2b1fea157814ea7b45f66b96b42f37",
+  "sources": [
+    {
+      "path": "data/aggregates/bwg-reference-day.json",
+      "sha256": "c403e7d2d279eb0b9ba5330d57b452c58155ee456a2c7054cfe2246f3e89eee4"
+    },
+    {
+      "path": "data/aggregates/infrastructure-series.json",
+      "sha256": "0f3df574f359d6044d5e4901aa258ef582474f9d6879e64e005bbfdb0b71c098"
+    },
+    {
+      "path": "data/aggregates/july-august-comparison.json",
+      "sha256": "bb3b522f74b1afb3536f9f6c930fcb55ee3bda02b245aa78d2c20ddb8feb5c7c"
+    },
+    {
+      "path": "data/aggregates/month-series.json",
+      "sha256": "12626c8fef5d158aff9d5060996fd7a271ed53a169a718ea329fa7d0c2a44ac4"
+    },
+    {
+      "path": "data/aggregates/reporting-continuity.json",
+      "sha256": "ab1d74c2a0ed51dec253e8bf5e4e9075f9128404828dbba54488cedbf2fb5312"
+    },
+    {
+      "path": "data/aggregates/rural-cohort.json",
+      "sha256": "73c74127380d9ab1ec91786ab6ceedb8661559435429c346cf84d9f14a751028"
+    },
+    {
+      "path": "data/aggregates/rural-swpc-districts.json",
+      "sha256": "9e5265778225d64a688e03fd531922d6060d7baac8b24b7a3ab8f4add753ca08"
+    },
+    {
+      "path": "data/aggregates/secretariat-cohort.json",
+      "sha256": "ca6fb88b829fbe791e83ec63b43af2cc04c5eca28bfa780b496547c17302cfba"
+    },
+    {
+      "path": "data/aggregates/ulb-service-series.json",
+      "sha256": "04a0a4f0375fe4d45ee82aee69c10407011684ba26b48ef948507ea3951c2c3a"
+    },
+    {
+      "path": "data/aggregates/ulb-service-snapshot.json",
+      "sha256": "c6fb70ef40db5acfd6c477eb4c8bb740ffd3b93ceb3e42b8fe61702d2df933cc"
+    },
+    {
+      "path": "data/current-catalogue.json",
+      "sha256": "28fd9e3356846c167e68be4628de20e47b12bbfd53a1c5ba63c258191dc0c2cd"
+    },
+    {
+      "path": "data/current-snapshots/cd_waste_process_plants_revival_new1_api.json",
+      "sha256": "08e9db4d1ffeab199391cb69c0d8b0463094259aebe59f3ad7acf5c9012edf71"
+    },
+    {
+      "path": "data/current-snapshots/compost_pits_api.json",
+      "sha256": "3d99de773a6f85bc42192686622a68870ba94e851967e6dc9a526dcde25f12b3"
+    },
+    {
+      "path": "data/current-snapshots/construction_of_csc_api.json",
+      "sha256": "1f3819b9b3d5fcbb5bd966aae877f5eb51e0cbc1d9c28c109530e61b475ea077"
+    },
+    {
+      "path": "data/current-snapshots/fstps_stps_cotreatment_new1_api.json",
+      "sha256": "feb0b9858a1fcc8dbf6cacd69556c8bffb57d95a7961f93686e6cc28c25826a7"
+    },
+    {
+      "path": "data/current-snapshots/housing_construction_of_ihhls_new1_api.json",
+      "sha256": "a38d8fc44756ca7ff1621b6a095274c746382db6f3612e332f847876f132c033"
+    },
+    {
+      "path": "data/current-snapshots/ihhl_new_identification_new1_api.json",
+      "sha256": "9273e40a609154cd12e53ee411df236ce4ea7848c3fc68b1825b0054cee24a7c"
+    },
+    {
+      "path": "data/current-snapshots/itc_wow_schools_api.json",
+      "sha256": "654249dd1f5dd967732042267b8404921cf961adc60449e813e689b96aefedd5"
+    },
+    {
+      "path": "data/current-snapshots/magic_drains_api.json",
+      "sha256": "d86ecb30fc7274662846159e399002f2554a2629852a725836e0e50457051a1c"
+    },
+    {
+      "path": "data/current-snapshots/msw_cbg_units_new1_api.json",
+      "sha256": "84c8d1a6b876c9f652f9ff71120faa32d0273c14353388aeb76bd54a199ac604"
+    },
+    {
+      "path": "data/current-snapshots/sasa_100_percent_clearance_of_legacy_waste_api.json",
+      "sha256": "15f2883a5a8b0431939d85c96192853f8271711653426d5dd8de1608245740c8"
+    },
+    {
+      "path": "data/current-snapshots/sasa_50_percent_green_spaces_api.json",
+      "sha256": "feb3e539d46cd64a10380ccb8c663230cffe729c13a648225343d48c1e8858c0"
+    },
+    {
+      "path": "data/current-snapshots/sasa_50_percent_greencover_api.json",
+      "sha256": "4176fce7045aa044acdd45efe57aa15c5e000ebc7630c8912cf83b9b6454528f"
+    },
+    {
+      "path": "data/current-snapshots/sasa_50_percent_rejuvenation_api.json",
+      "sha256": "99bd6c46de14bcc9718829f216631a6b85806f75777612509b9daff5fa078506"
+    },
+    {
+      "path": "data/current-snapshots/sasa_cdma_ulbs_ewaste_collection_mechanism_api.json",
+      "sha256": "770a4d1f053387db557e1c111155838a748ec7b3d5796c824f1f9a7721c30177"
+    },
+    {
+      "path": "data/current-snapshots/sasa_cdma_ulbs_single_use_plastic_ban_api.json",
+      "sha256": "7b577141014688518ca9d602e95be23fc05df0adc27e2e30447c09788cfa8093"
+    },
+    {
+      "path": "data/current-snapshots/sasa_declaration_of_odf_plus_model_villages_api.json",
+      "sha256": "67160f75012fbf1cff7f2ce4cb4f1dff785ecbb3d19fd449e5148751629e5088"
+    },
+    {
+      "path": "data/current-snapshots/sasa_establishment_of_gobardhan_units_api.json",
+      "sha256": "55d179b26e3b01bcbca785629a88cbb6e4449d3937976186a1a4705e6ad49f19"
+    },
+    {
+      "path": "data/current-snapshots/sasa_establishment_of_plastic_waste_management_units_api.json",
+      "sha256": "98b9c289c337b3259474550522c49c7851480a280dcd4c21ec494de6b9f83890"
+    },
+    {
+      "path": "data/current-snapshots/sasa_households_promoted_for_terrace_gardening_kitchen_gardens_api.json",
+      "sha256": "314cf51cbe50bcb869064ede9ebe1fe801e49554898b970771b518005251fbba"
+    },
+    {
+      "path": "data/current-snapshots/sasa_mepma_entrepreneurs_promoted_for_circular_economy_api.json",
+      "sha256": "be44221a35260d63aee6455c15f7e71a32855746cb7fbd4143fce6990a121ff5"
+    },
+    {
+      "path": "data/current-snapshots/sasa_mepma_households_promoted_for_home_composite_api.json",
+      "sha256": "91cdf155a2fafab3d609cafd7b760f94dd00cad038ba753b92519cb50bb74102"
+    },
+    {
+      "path": "data/current-snapshots/sasa_pr_no_of_swpcs_operationalised_api_27_aug_2026.json",
+      "sha256": "214f15a3eefffac25e99ead7712af37c4e66455818b52a5928372683f340ce27"
+    },
+    {
+      "path": "data/current-snapshots/sasa_sac_door_to_door_e_autos_api.json",
+      "sha256": "1efd39ec49e3ba811975d779e3300b5ef449e3c794af788dead74125d45150b5"
+    },
+    {
+      "path": "data/current-snapshots/sasa_sac_door_to_door_push_carts_api.json",
+      "sha256": "69b4db62ca3cce64725d63a868095f9e64255c88905a54fd13ee4594aba7598d"
+    },
+    {
+      "path": "data/current-snapshots/sasa_sac_door_to_door_tri_cycles_api.json",
+      "sha256": "fa48d00aa9b716118dfbbd643003ec2c154a1987df0aec93b047531d12367210"
+    },
+    {
+      "path": "data/current-snapshots/sasa_sac_machinery_compactors_api.json",
+      "sha256": "02fae2dd267669a89c76d1ff71a9fe5004fe73bd10e0a84e1f9e4ee0362fe7fd"
+    },
+    {
+      "path": "data/current-snapshots/sasa_sac_machinery_e_autos_service_model_api.json",
+      "sha256": "fd444c6dd88dd055f6bbf20ba78c93cf80619bf3dde0f857b4a0f066fb90b1cc"
+    },
+    {
+      "path": "data/current-snapshots/sasa_sac_msw_processing_facilities_iswm_facilities_api.json",
+      "sha256": "df381ab7cc1d7fc05d9cb580a484fe222cb08f7d16fcf538aee50697696fdf89"
+    },
+    {
+      "path": "data/current-snapshots/sasa_sac_sweeping_machines_information_api.json",
+      "sha256": "4579c79a19459b7ec1161fd5d96952e98f30432574e6d165df050b0860733f86"
+    },
+    {
+      "path": "data/current-snapshots/sbm_construction_of_ihhls_new1_api.json",
+      "sha256": "d1c5f13bb958a52d27535a377b0fea25b2d8e80a13fbceb906ce6a2424595966"
+    },
+    {
+      "path": "data/current-snapshots/serp_circular_economy_api.json",
+      "sha256": "926485030aed889a1eb7df0137db0aa2d30402e1d033ecf07c5ed55d14e42fb7"
+    },
+    {
+      "path": "data/current-snapshots/serp_kitchen_garden_api.json",
+      "sha256": "e6980ad4f2a267a08d45745ab6af39a707f545d25ae543abc60ac968d725dcfb"
+    },
+    {
+      "path": "data/current-snapshots/serp_swachhata_awareness_api.json",
+      "sha256": "c39335f844bd2c3ac55778a5f3c369b6610d78b9456b69c35d43a5f6b117e778"
+    },
+    {
+      "path": "data/current-snapshots/sewage_treated_qty_new1_api.json",
+      "sha256": "2b091f8c661447c0700eb13c0acc4dd4b325379184c31eabe778eff5c60639ac"
+    },
+    {
+      "path": "data/current-snapshots/soak_pits_api.json",
+      "sha256": "82c31b888103cc4dd861d0c9e953dc141bfd62c806b2aa2d9dae774b64297917"
+    },
+    {
+      "path": "data/current-snapshots/swacch_survekshan_info_new1_api.json",
+      "sha256": "f32eb33963e9173afb92dad3f02370fd55b875f112a2ad79f84146d6e73ac92c"
+    },
+    {
+      "path": "data/full-snapshots/cd_waste_process_plants_revival_new1_api.json",
+      "sha256": "3e54df4e9959999f03939bc550b6a5c64cc09536e1c4af498ada98eb145edf30"
+    },
+    {
+      "path": "data/full-snapshots/compost_pits_api.json",
+      "sha256": "97c7feb7d390f4c7874588b57eec33184e9d41ecae9870d57c674620003e2852"
+    },
+    {
+      "path": "data/full-snapshots/construction_of_csc_api.json",
+      "sha256": "ee5ae848a221dd28015584f3a5ac5d82719fa85c71862693f7525aa29b366314"
+    },
+    {
+      "path": "data/full-snapshots/fstps_stps_cotreatment_new1_api.json",
+      "sha256": "b9e1b8e379f59b19bc16745bd1d5e8a4e78ff8d21b412a712d63d467a0e65fc8"
+    },
+    {
+      "path": "data/full-snapshots/housing_construction_of_ihhls_new1_api.json",
+      "sha256": "eb23a7b2966310503926c696e49cc8b8731fa26338b1d603ddf2aa28ac3d5c16"
+    },
+    {
+      "path": "data/full-snapshots/ihhl_new_identification_new1_api.json",
+      "sha256": "c78caae87ad865c951ea29eb79356b097c413127153578316d0da8eb7bbc64fa"
+    },
+    {
+      "path": "data/full-snapshots/itc_wow_schools_api.json",
+      "sha256": "18b6bac6d686adc13b150313a9238b50721436dc4f56ab2011043126b58367c1"
+    },
+    {
+      "path": "data/full-snapshots/magic_drains_api.json",
+      "sha256": "c2f6a2b8a400a1c643bbf9a91f4c937512c467e6b2c1dff43f7ab4c8696bfb62"
+    },
+    {
+      "path": "data/full-snapshots/msw_cbg_units_new1_api.json",
+      "sha256": "61c1db0f3875517b15af094b38591605fd57ecd7b1b7b67919a27f86230bcea6"
+    },
+    {
+      "path": "data/full-snapshots/sasa_100_percent_clearance_of_legacy_waste_api.json",
+      "sha256": "e3d52619c89518146ffb5ba9801d44d9a7c956fb93457cced17366ed37e9f3ce"
+    },
+    {
+      "path": "data/full-snapshots/sasa_50_percent_green_spaces_api.json",
+      "sha256": "07251c65a1aaf2e952bbc1c106cb3214c8da7e6965a98ffc5d7ee5c0b5fc33d6"
+    },
+    {
+      "path": "data/full-snapshots/sasa_50_percent_greencover_api.json",
+      "sha256": "663b9f19ebd95f472f8e8ecc4d7ad328882d6cf27a99ac0c2c8f1b5e8fffa49d"
+    },
+    {
+      "path": "data/full-snapshots/sasa_50_percent_rejuvenation_api.json",
+      "sha256": "e18e8dc4514339def9173be4a1fbaa3d4324b377e383e4ee332daa2d72e7e287"
+    },
+    {
+      "path": "data/full-snapshots/sasa_cdma_ulbs_ewaste_collection_mechanism_api.json",
+      "sha256": "cba80404bc3d44024e62c67fcd6784b0eb8e718490fa168982521bf246dac057"
+    },
+    {
+      "path": "data/full-snapshots/sasa_cdma_ulbs_single_use_plastic_ban_api.json",
+      "sha256": "bdef2fb678122f5dee6b630d97d3aa4215e2b0a63a07befef486e8a892e0552c"
+    },
+    {
+      "path": "data/full-snapshots/sasa_declaration_of_odf_plus_model_villages_api.json",
+      "sha256": "6a8267fcc85b44d6def32f98cf2d4828864ed0284a23ceb212fc8eba2eda70c2"
+    },
+    {
+      "path": "data/full-snapshots/sasa_establishment_of_gobardhan_units_api.json",
+      "sha256": "6960f97c4482fc6580a2ac4b450c6d06681bf29981e4054e1d2376d262c9d2e1"
+    },
+    {
+      "path": "data/full-snapshots/sasa_establishment_of_plastic_waste_management_units_api.json",
+      "sha256": "5432e2b52b7d555eecfe6ef54ceead49fe0340e2f392646a1f7bc9e8958b94dd"
+    },
+    {
+      "path": "data/full-snapshots/sasa_households_promoted_for_terrace_gardening_kitchen_gardens_api.json",
+      "sha256": "e29355973acb628123ec062dc2280251877cd0275e3f38be4a3db7fc5118bd8d"
+    },
+    {
+      "path": "data/full-snapshots/sasa_itc_wow_program_in_schools_api.json",
+      "sha256": "ae88804b7a900b26b807c3670432f8a669db0f446b0cc7fc72a855472a089119"
+    },
+    {
+      "path": "data/full-snapshots/sasa_mepma_entrepreneurs_promoted_for_circular_economy_api.json",
+      "sha256": "bb6711a7ce969f362810c84f2430183e1432702765a313dd6e058902254246e0"
+    },
+    {
+      "path": "data/full-snapshots/sasa_mepma_households_promoted_for_home_composite_api.json",
+      "sha256": "c103a12e7f9ec2b22a3d80db5632bef0491f86445e54e91bbe92002244c820e1"
+    },
+    {
+      "path": "data/full-snapshots/sasa_pr_no_of_swpcs_operationalised_api_27_aug_2026.json",
+      "sha256": "abe39574d913942f3f7653c82e1982a45781ea835962ea96d24a3feeb716b92d"
+    },
+    {
+      "path": "data/full-snapshots/sasa_sac_c_d_waste_processing_api.json",
+      "sha256": "a800d2795461fd54d245336cc3b0ca448ce7fcfccfcaab934efbfb977e7efa0e"
+    },
+    {
+      "path": "data/full-snapshots/sasa_sac_door_to_door_e_autos_api.json",
+      "sha256": "0f5d925527d4f037294341dc755fb4f0574126e29413dcbfac360c47bc5b700b"
+    },
+    {
+      "path": "data/full-snapshots/sasa_sac_door_to_door_push_carts_api.json",
+      "sha256": "33462215f50472557227e719c486be0bcc32a84a895a269cfbd8392c2b32d4cd"
+    },
+    {
+      "path": "data/full-snapshots/sasa_sac_door_to_door_tri_cycles_api.json",
+      "sha256": "1d19723a8ada9b6d3993e6c82e848b9b839e636730c8531ae905111cb8927bf4"
+    },
+    {
+      "path": "data/full-snapshots/sasa_sac_establishing_fstps_information_api.json",
+      "sha256": "fdd3da6a66c6c033af52787cd3f67886662654679e6725c7e046ef82324b690e"
+    },
+    {
+      "path": "data/full-snapshots/sasa_sac_identification_of_new_ihhls_api.json",
+      "sha256": "6a498b86581e39606eb9cfabfcb1528b2ddf14ccd3cf8db6cbf032fe836bd0b4"
+    },
+    {
+      "path": "data/full-snapshots/sasa_sac_machinery_compactors_api.json",
+      "sha256": "082bff7d923e7d8723d65b5e144525797c2845c8ecc33563fd5ff296ec435c36"
+    },
+    {
+      "path": "data/full-snapshots/sasa_sac_machinery_e_autos_service_model_api.json",
+      "sha256": "71989eebf1668a9a2b05c6d858643d7f7d71f3e85bd591e81aad8459ee80ba04"
+    },
+    {
+      "path": "data/full-snapshots/sasa_sac_msw_processing_facilities_cbg_units_api.json",
+      "sha256": "8bb709144df343e3e49bd57648f01a9e4df1a4cfa0549fdec9051252a9cdc326"
+    },
+    {
+      "path": "data/full-snapshots/sasa_sac_msw_processing_facilities_iswm_facilities_api.json",
+      "sha256": "a9ff167d5d9a3dfd98d5fdecf94084b228dc800dcd2718b1b9290dba0bb9c446"
+    },
+    {
+      "path": "data/full-snapshots/sasa_sac_swacch_survekshan_information_gfc_status_api.json",
+      "sha256": "d6859939c7b04ac5028c42a9d00124f0d5be416f342034187d3f38f90ad4d94a"
+    },
+    {
+      "path": "data/full-snapshots/sasa_sac_swacch_survekshan_information_national_rank_api.json",
+      "sha256": "3958211570ed804574daaf1296b14e419d03f1ff5f6df4c19538523f0e87cbf9"
+    },
+    {
+      "path": "data/full-snapshots/sasa_sac_swacch_survekshan_information_odf_status_api.json",
+      "sha256": "0cd7c00f69c7f89d93e5433498c8f46cac4d955e4ac55321c13b6ba60445a34c"
+    },
+    {
+      "path": "data/full-snapshots/sasa_sac_sweeping_machines_information_api.json",
+      "sha256": "43874b898bf55e84aa92d1fcfc2847c5312f95b995a4336226e059235cbaaec5"
+    },
+    {
+      "path": "data/full-snapshots/sbm_construction_of_ihhls_new1_api.json",
+      "sha256": "f3781e914c9e008a68dafb09b2214e5fa70032f209133ba278050cc3468c5865"
+    },
+    {
+      "path": "data/full-snapshots/serp_circular_economy_api.json",
+      "sha256": "df4c8c3af4be8350531f1a427773f7f10134262414b98790dca0de6dd8b56eaf"
+    },
+    {
+      "path": "data/full-snapshots/serp_kitchen_garden_api.json",
+      "sha256": "eca490ba79ff186c2e4ce69eb4448d478040140769c39f2f11f42f97d3f576b0"
+    },
+    {
+      "path": "data/full-snapshots/serp_swachhata_awareness_api.json",
+      "sha256": "60cf467a0197d32b12db77f6f1f404a657218ab02b71029d2c9094ddcc2320b6"
+    },
+    {
+      "path": "data/full-snapshots/sewage_treated_qty_new1_api.json",
+      "sha256": "ab62e539995da65b5a47f9951f855f5f53e57c889953ad7705d7b17e735f1135"
+    },
+    {
+      "path": "data/full-snapshots/soak_pits_api.json",
+      "sha256": "7eb98ad2551b07a0747fa82a961ee73750d2bbcc8d649e8a2fb9bd2fd1babc16"
+    },
+    {
+      "path": "data/full-snapshots/swacch_survekshan_info_new1_api.json",
+      "sha256": "f697843be47996ea61757201eb1f6f6b2d33b409fba2d4132fae2df93f5e98b6"
+    },
+    {
+      "path": "data/groundwater-series/2026-10-04/ground_water_datasources_api.json",
+      "sha256": "ebda7c39c92f3766d3d9372d6e1ce951ae23658d8a242eae315fa260f5155b06"
+    },
+    {
+      "path": "data/groundwater-series/2026-10-04/groundwater_aggregatedreadings_api.json",
+      "sha256": "01c51561421c07314b29afe9d7b461241fe7cbf25411d6fe4ecea1f00f00b0b0"
+    },
+    {
+      "path": "data/groundwater-series/2026-10-05/ground_water_datasources_api.json",
+      "sha256": "ec3d15efa084a9d987c14c4a750c7aa3aa0ab45dd02a5136641a440e59c29ce0"
+    },
+    {
+      "path": "data/groundwater-series/2026-10-05/groundwater_aggregatedreadings_api.json",
+      "sha256": "027a663244f4c01a81cdf3832d81bba6ca474af7719a50c8b8d89d0c56281909"
+    },
+    {
+      "path": "data/groundwater-series/2026-11-18/ground_water_datasources_api.json",
+      "sha256": "9e587a5d1d695e80215e4c13324f566d2b8fea26b778a85a50d42f1f906aaf21"
+    },
+    {
+      "path": "data/groundwater-series/2026-11-18/groundwater_aggregatedreadings_api.json",
+      "sha256": "528a1124611038e6db4a5cf5a353a815d28019bb0fe5883c644dca507abe9f1d"
+    },
+    {
+      "path": "data/large-retention-audit.json",
+      "sha256": "52e9b850b1d103d07959f2666b662de84df6063be25cffe375aa203bbb8c1b0c"
+    },
+    {
+      "path": "data/retention-repairs/2026-09-14/compost_pits_api__district_name-Nellore.json",
+      "sha256": "0c97cdf70786fbd4dd210f6e35118ee42e03898bb9fe329a0962968f7138b698"
+    },
+    {
+      "path": "data/retention-repairs/2026-09-14/ihhl_new_identification_new1_api__lgd_dist_code-790.json",
+      "sha256": "abcb1f2a8b83fbe1e48e2166052692423fe7f5b949cf9a54ae49144084294efb"
+    },
+    {
+      "path": "data/retention-repairs/2026-09-14/magic_drains_api__district_name-Guntur.json",
+      "sha256": "895d1b7815a111341d2fb385a520385f3d389e7408e4b820811fd7297899b0f3"
+    },
+    {
+      "path": "data/retention-repairs/2026-09-14/sasa_100_percent_clearance_of_legacy_waste_api__month_id-6_year-2026.json",
+      "sha256": "93afc876aedfc854a32078068da8a5e3fe0a68724fb1e023f2c6c9bdb26b8e7e"
+    },
+    {
+      "path": "data/retention-repairs/2026-09-14/sasa_100_percent_clearance_of_legacy_waste_api__month_id-7_year-2026.json",
+      "sha256": "e36c87a6f3c676bd77a873e4b5b0e552ef776e32fef329f5214faf879d0264f9"
+    },
+    {
+      "path": "data/retention-repairs/2026-09-14/sasa_50_percent_green_programme__by-lgd_dist_code.json",
+      "sha256": "c9604dfef876acf9a216ab97f47183fd20618bd9186163fee12466da4f37c48b"
+    },
+    {
+      "path": "data/retention-repairs/2026-09-14/sewage_treated_qty_new1_api__by-lgd_dist_code.json",
+      "sha256": "c6bfb6d2017f1f0fcfcce2c7adbb75486946f9c53381def9a7ee9f1a6a3654ed"
+    },
+    {
+      "path": "data/retention-repairs/2026-09-14/soak_pits_api__district_name-Nellore.json",
+      "sha256": "a208088336f567351e1f6cd8e68eb35f2fa684769a521c06ab381427ba4cd56a"
+    },
+    {
+      "path": "data/snapshot-fingerprints.json",
+      "sha256": "3fcfca341f0bfa620db8ea8479c77f02540e8eda1c69ab313e70ae4537fcf177"
+    },
+    {
+      "path": "data/snapshots/sasa_100_percent_clearance_of_legacy_waste_api.json",
+      "sha256": "735b655e472e60b115ea2d3bad615fbc1d616086b03e74d27b602bbb4abceba7"
+    },
+    {
+      "path": "data/snapshots/sasa_50_percent_green_spaces_api.json",
+      "sha256": "b24cc058be682537249610f6437d0494200af166f1bc8b219d2dc5cb879124cb"
+    },
+    {
+      "path": "data/snapshots/sasa_50_percent_greencover_api.json",
+      "sha256": "0090a26b6dde960140912c39a517e668063634697afb2ac3ffc5a6b86519a126"
+    },
+    {
+      "path": "data/snapshots/sasa_50_percent_rejuvenation_api.json",
+      "sha256": "182704dedc93f5f9e84ceed433b951d4cb0eaf672f85f3458611e1015a177be7"
+    },
+    {
+      "path": "data/snapshots/sasa_cdma_ulbs_ewaste_collection_mechanism_api.json",
+      "sha256": "76e8c24d88039c6cc4da2b5391cfaa633378c907140ce61c6eb2b7f4e9d3e60e"
+    },
+    {
+      "path": "data/snapshots/sasa_cdma_ulbs_single_use_plastic_ban_api.json",
+      "sha256": "29683dc868766f856e35bac79bffed21c351632a061899d8aaf7530cced5e7e3"
+    },
+    {
+      "path": "data/snapshots/sasa_declaration_of_odf_plus_model_villages_api.json",
+      "sha256": "0f9b3d9a4922c751a9bbc094ebfa569a128811705b6176fac0d8473ec91175d7"
+    },
+    {
+      "path": "data/snapshots/sasa_establishment_of_plastic_waste_management_units_api.json",
+      "sha256": "84c32dcbf1381720109eb6c2fbfb38c074f03df5c03d29209d89a5e80bf17a09"
+    },
+    {
+      "path": "data/snapshots/sasa_households_promoted_for_terrace_gardening_kitchen_gardens_api.json",
+      "sha256": "5549050751ca8a48c3be6b1080186edc6266fab3157b179daf07de7a8b80432b"
+    },
+    {
+      "path": "data/snapshots/sasa_itc_wow_program_in_schools_api.json",
+      "sha256": "753c38c3d2325f92f35b26802d5d76fecc6c166af933e3d40a1d83eb007ad412"
+    },
+    {
+      "path": "data/snapshots/sasa_mepma_entrepreneurs_promoted_for_circular_economy_api.json",
+      "sha256": "d5002221c9a2b0ea8ab033adec4c2fb6daa7d49f7a0d33868966dcd0c74ed7bd"
+    },
+    {
+      "path": "data/snapshots/sasa_mepma_households_promoted_for_home_composite_api.json",
+      "sha256": "ff3c51c95916539cebbef23d4701e927d6a33fcfe657e198c18519444571bb48"
+    },
+    {
+      "path": "data/snapshots/sasa_sac_c_d_waste_processing_api.json",
+      "sha256": "d89a1aed6e96de034be4cd3fb59ea2bd0cf20fb05e41fc0da0fa1d2afd8998d7"
+    },
+    {
+      "path": "data/snapshots/sasa_sac_door_to_door_e_autos_api.json",
+      "sha256": "db6e5b6f8cc21dc4a4cf84708144a9773797d956ab960a66eec1bc511566dd20"
+    },
+    {
+      "path": "data/snapshots/sasa_sac_door_to_door_push_carts_api.json",
+      "sha256": "1ed7727a26190f53fc467ba16026f6ecc704d8a73100753e19fd1dbd204b3669"
+    },
+    {
+      "path": "data/snapshots/sasa_sac_door_to_door_tri_cycles_api.json",
+      "sha256": "1cd7ce126e47ebf54daa3cda67936c896ce2f958566f875c92d432f0f423aabc"
+    },
+    {
+      "path": "data/snapshots/sasa_sac_establishing_fstps_information_api.json",
+      "sha256": "73286150219fef7dd8db1544dfa57c49621f1fc42ae8dec5500d18a5c3243c3b"
+    },
+    {
+      "path": "data/snapshots/sasa_sac_identification_of_new_ihhls_api.json",
+      "sha256": "fdc6e574014e5598fe0d00c3760024cb1b198758ab3a5ead1b6edd6cc8329bc2"
+    },
+    {
+      "path": "data/snapshots/sasa_sac_machinery_compactors_api.json",
+      "sha256": "020a7791b620aeee2da87359e22b41461c0dac1b82b522c9deb4a9156fa83e5a"
+    },
+    {
+      "path": "data/snapshots/sasa_sac_machinery_e_autos_service_model_api.json",
+      "sha256": "7346faa9c18217ca162045cd94fe2d815546460a176a161aafa4d71804f90d44"
+    },
+    {
+      "path": "data/snapshots/sasa_sac_msw_processing_facilities_cbg_units_api.json",
+      "sha256": "6ee56fb5149ba3e4b6d814ad4f7614d850f5486ea970cd9960c7174728214609"
+    },
+    {
+      "path": "data/snapshots/sasa_sac_msw_processing_facilities_iswm_facilities_api.json",
+      "sha256": "00c8370edc2cfe6cfd479272dcec5ffff96b9deab7be4ba979e531edb7c44da3"
+    },
+    {
+      "path": "data/snapshots/sasa_sac_swacch_survekshan_information_gfc_status_api.json",
+      "sha256": "e539bea322a0fef5b970f201e598c92a7a6f74009a189af6af5a5ec1c49ca72c"
+    },
+    {
+      "path": "data/snapshots/sasa_sac_swacch_survekshan_information_national_rank_api.json",
+      "sha256": "e8b78b7d4cb0332954615d4bb287514a28b96c1e084acf1e1aceac6a70d20677"
+    },
+    {
+      "path": "data/snapshots/sasa_sac_swacch_survekshan_information_odf_status_api.json",
+      "sha256": "0da48d1201e4f99650ba39d73e921bf337f7e8fe22d381a1d30dda653a25cb54"
+    },
+    {
+      "path": "data/snapshots/sasa_sac_sweeping_machines_information_api.json",
+      "sha256": "bb14c86aaa1383d0cbddc502d01bc8cc366396f30b8c10d59a5f16cae671c0e9"
+    },
+    {
+      "path": "data/snapshots/serp_circular_economy_api.json",
+      "sha256": "46cbe87e64afd8929dc9b7e470993c0dbd2ff15741702f9d0f99cfe139dcf077"
+    },
+    {
+      "path": "data/snapshots/serp_kitchen_garden_api.json",
+      "sha256": "0dc5034b90a5e1364bcf8c573e03a6abe081ed9d9489238a3f672a0bc9f427db"
+    },
+    {
+      "path": "data/snapshots/serp_swachhata_awareness_api.json",
+      "sha256": "e407cf19adc3e1d2e86ec39ad287e59549cb792f00176a1a5d06c48d125c0c11"
+    }
+  ]
+}

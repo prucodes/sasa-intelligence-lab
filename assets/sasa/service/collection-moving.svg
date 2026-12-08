@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="74" viewBox="9 8 112 74" fill="none">
+ <defs>
+  <pattern id="etch" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(31)">
+   <path d="M0 0v3.6" stroke="#bcdbca" stroke-width=".65" opacity=".48"/>
+  </pattern>
+  <linearGradient id="land" x1="19" y1="0" x2="111" y2="0" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#c4ad77" stop-opacity="0"/><stop offset=".14" stop-color="#c4ad77" stop-opacity=".7"/>
+   <stop offset=".86" stop-color="#c4ad77" stop-opacity=".7"/><stop offset="1" stop-color="#c4ad77" stop-opacity="0"/>
+  </linearGradient>
+ </defs>
+ <g stroke-linecap="round" stroke-linejoin="round">
+   <path d="m76 51 17-4 14 3-17 4z" fill="#749782" stroke="#c3ccb2" stroke-width="1.15"/>
+   <path d="m77 53 13 3 15-4-4 17-10 3-10-3z" fill="#416958" stroke="#bdc9aa" stroke-width="1.2"/>
+   <path d="m90 56 1 15 10-3 3-14z" fill="url(#etch)"/>
+   <path d="m78 51-3-6-5-1" stroke="#d3b87b" stroke-width="1.8"/>
+   <path d="m82 58 6 1" stroke="#d5bd85"/>
+   <circle cx="83" cy="71" r="2.3" fill="#112e2d" stroke="#9db8a6"/>
+   <circle cx="97" cy="72" r="2.5" fill="#112e2d" stroke="#c1c8a7"/>
+ </g>
+</svg>

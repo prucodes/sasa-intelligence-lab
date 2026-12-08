@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="106" height="74" viewBox="170 8 106 74" fill="none">
+ <defs>
+  <pattern id="etch" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(31)">
+   <path d="M0 0v3.6" stroke="#39605b" stroke-width=".65" opacity=".4"/>
+  </pattern>
+  <linearGradient id="land" x1="170" y1="0" x2="276" y2="0" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#8e6d00" stop-opacity="0"/><stop offset=".14" stop-color="#8e6d00" stop-opacity=".7"/>
+   <stop offset=".86" stop-color="#8e6d00" stop-opacity=".7"/><stop offset="1" stop-color="#8e6d00" stop-opacity="0"/>
+  </linearGradient>
+ </defs>
+ <path d="M170 77h106" stroke="url(#land)" stroke-width="1.1"/>
+ <g stroke-linecap="round" stroke-linejoin="round">
+   <path d="m175 72 33 4 17-4 25 4 22-5-57-6z" fill="#c4d8d2"/>
+   <path d="m180 39 29 2 8-4-2 30-8 5-23-2z" fill="#cff3e5" stroke="#355c57" stroke-width="1.4"/>
+   <path d="m209 42 8-4-2 29-8 5z" fill="url(#etch)" stroke="#2e5450" stroke-width=".9"/>
+   <path d="m177 36 9-4 29 2 5 3-11 5-32-3z" fill="#dbf9ec" stroke="#385e5a" stroke-width="1.4"/>
+   <path d="m188 32 1-4 9 .6 1 3.8" stroke="#907426" stroke-width="1.6"/>
+   <path d="M188 61q-3-12 14-14 0 13-12 14z" fill="#6a9173"/>
+   <path d="m188 64 11-14" stroke="#bed3cc" stroke-width="1.2"/>
+   <path d="m228 39 28 2 9-4-3 30-8 5-22-2z" fill="#e0e6d5" stroke="#86793b" stroke-width="1.4"/>
+   <path d="m256 42 9-4-3 29-8 5z" fill="url(#etch)" stroke="#807435" stroke-width=".9"/>
+   <path d="m225 36 9-4 29 2 5 3-11 5-32-3z" fill="#eef0d8" stroke="#8e7733" stroke-width="1.4"/>
+   <path d="m236 32 1-4 9 .6 1 3.8" stroke="#907426" stroke-width="1.6"/>
+   <path d="m238.5 48 5 .4-.3 3.3 2.3 3.9-.7 7.7-9.6-.8.7-7.7 2.3-3.4z" fill="#97884a"/>
+   <path d="m238.6 46.8 5.2.4m-7.4 10.4 7.8.6" stroke="#1f4642" stroke-width="1.1"/>
+ </g>
+</svg>

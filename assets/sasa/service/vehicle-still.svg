@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="106" height="74" viewBox="8 8 106 74" fill="none">
+ <defs>
+  <pattern id="etch" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(31)">
+   <path d="M0 0v3.6" stroke="#bcdbca" stroke-width=".65" opacity=".48"/>
+  </pattern>
+  <linearGradient id="land" x1="18" y1="0" x2="104" y2="0" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#c4ad77" stop-opacity="0"/><stop offset=".14" stop-color="#c4ad77" stop-opacity=".7"/>
+   <stop offset=".86" stop-color="#c4ad77" stop-opacity=".7"/><stop offset="1" stop-color="#c4ad77" stop-opacity="0"/>
+  </linearGradient>
+ </defs>
+ <path d="M18 77h86" stroke="url(#land)" stroke-width="1.1"/>
+ <g stroke-linecap="round" stroke-linejoin="round">
+   
+ </g>
+</svg>

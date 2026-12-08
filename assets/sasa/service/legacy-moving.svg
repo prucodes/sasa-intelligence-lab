@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="124" height="74" viewBox="6 8 124 74" fill="none">
+ <defs>
+  <pattern id="etch" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(31)">
+   <path d="M0 0v3.6" stroke="#bcdbca" stroke-width=".65" opacity=".48"/>
+  </pattern>
+  <linearGradient id="land" x1="6" y1="0" x2="130" y2="0" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#c4ad77" stop-opacity="0"/><stop offset=".14" stop-color="#c4ad77" stop-opacity=".7"/>
+   <stop offset=".86" stop-color="#c4ad77" stop-opacity=".7"/><stop offset="1" stop-color="#c4ad77" stop-opacity="0"/>
+  </linearGradient>
+ </defs>
+ <g stroke-linecap="round" stroke-linejoin="round">
+   <path d="M102.4 54.6 106 51.6 85.4 30.2l-4 1.6z" fill="#77785a" stroke="#d8c89c" stroke-width="1.2"/>
+   <path d="M81.2 32.2 85.6 31 73.6 50.4l-3.8-1.2z" fill="#5b624c" stroke="#cec59c" stroke-width="1.15"/>
+   <path d="M99 50.6 88 37.4" stroke="#d5bd85" stroke-width="1.2"/>
+   <path d="M68.6 46.4c-3.4 1.2-5 4.4-4 7.6l8.8 1.4 3-6z" fill="#1a3938" stroke="#c4cbb0" stroke-width="1.1"/>
+   <circle cx="83.4" cy="31.4" r="1.6" fill="#d5bd85"/>
+ </g>
+</svg>
