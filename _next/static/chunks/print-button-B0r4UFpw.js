@@ -1,0 +1,1 @@
+import{i as e}from"./framework-B7-2qF9Y.js";var t=e();function n({label:e=`Print this card`}){return(0,t.jsxs)(`button`,{type:`button`,className:`pv-print`,onClick:()=>window.print(),children:[(0,t.jsx)(`svg`,{viewBox:`0 0 24 24`,"aria-hidden":`true`,children:(0,t.jsx)(`path`,{d:`M7 9V3h10v6M7 17H4v-7h16v7h-3M7 14h10v7H7z`})}),e]})}export{n as PrintButton};
