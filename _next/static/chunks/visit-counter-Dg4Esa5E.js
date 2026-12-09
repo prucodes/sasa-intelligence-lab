@@ -1,0 +1,1 @@
+var e=`sasa-intelligence-lab-`,t=new Set;function n(n,{once:r=!1}={}){let i=`${e}${n.toLowerCase().replace(/[^a-z0-9]+/g,`-`).replace(/^-|-$/g,``)}`.slice(0,120);if(r&&t.has(i))return;let a=window.goatcounter;a?.count&&(t.add(i),a.count({path:i,title:i,event:!0}))}export{n as t};

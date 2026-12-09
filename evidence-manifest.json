@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-08T23:27:00.428Z",
-  "revision": "3c3f4df4d8b46b6f63f9ce94164eae0e44c7fd35",
+  "builtAt": "2026-12-09T04:49:35.809Z",
+  "revision": "0e68ac0f99d81745219b19dbc6c6985e623592ab",
   "workingTreeModified": true,
   "basePath": "/sasa-intelligence-lab",
   "note": "Build time is not a source observation or retrieval date. Source periods remain attached to each reading.",
-  "evidenceHash": "3e1686eea74d65d60d80f80a79cf265ebc2b1fea157814ea7b45f66b96b42f37",
+  "evidenceHash": "17472d5a2c74ef639f5006f891e0c6348ca9a4650ae3df14f63422658d73c945",
   "sources": [
     {
       "path": "data/aggregates/bwg-reference-day.json",
@@ -550,6 +550,10 @@
     {
       "path": "data/snapshots/serp_swachhata_awareness_api.json",
       "sha256": "e407cf19adc3e1d2e86ec39ad287e59549cb792f00176a1a5d06c48d125c0c11"
+    },
+    {
+      "path": "data/town-positions.json",
+      "sha256": "3d9f8fd41c30e6ca226341f8d54346cf9001e0ef0f6b9b4c9f74e62345711e1c"
     }
   ]
 }
