@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-09T13:23:43.779Z",
-  "revision": "054011bd39ad70b89ed63a2040dd11f587526e95",
+  "builtAt": "2026-12-09T14:07:26.215Z",
+  "revision": "b0308c018ef6ace74e0a5e39c537f79f06c0f2b4",
   "workingTreeModified": true,
   "basePath": "/sasa-intelligence-lab",
   "note": "Build time is not a source observation or retrieval date. Source periods remain attached to each reading.",
-  "evidenceHash": "17472d5a2c74ef639f5006f891e0c6348ca9a4650ae3df14f63422658d73c945",
+  "evidenceHash": "e5d3a16d453e8d0b6b8527209733a0ccce8d09b284e5acfb852bb5710d31074e",
   "sources": [
     {
       "path": "data/aggregates/bwg-reference-day.json",
@@ -550,6 +550,10 @@
     {
       "path": "data/snapshots/serp_swachhata_awareness_api.json",
       "sha256": "e407cf19adc3e1d2e86ec39ad287e59549cb792f00176a1a5d06c48d125c0c11"
+    },
+    {
+      "path": "data/swachh-survekshan-2024-25.json",
+      "sha256": "4a84fde7d248a6b3ba8c88d826a7bcf940d83770c9b52dc994cb42dac9e6211f"
     },
     {
       "path": "data/town-positions.json",
