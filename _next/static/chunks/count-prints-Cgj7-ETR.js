@@ -1,1 +1,0 @@
-import{r as e}from"./rolldown-runtime-D_LisJZ_.js";import{r as t}from"./framework-B7-2qF9Y.js";import{t as n}from"./visit-counter-Dg4Esa5E.js";var r=e(t(),1);function i({event:e}){return(0,r.useEffect)(()=>{let t=()=>n(e);return window.addEventListener(`beforeprint`,t),()=>window.removeEventListener(`beforeprint`,t)},[e]),null}export{i as CountPrints};

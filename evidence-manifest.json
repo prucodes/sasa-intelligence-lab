@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-09T04:49:35.809Z",
-  "revision": "0e68ac0f99d81745219b19dbc6c6985e623592ab",
+  "builtAt": "2026-12-09T13:23:43.779Z",
+  "revision": "054011bd39ad70b89ed63a2040dd11f587526e95",
   "workingTreeModified": true,
   "basePath": "/sasa-intelligence-lab",
   "note": "Build time is not a source observation or retrieval date. Source periods remain attached to each reading.",
