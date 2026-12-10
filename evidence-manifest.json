@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-09T14:07:26.215Z",
-  "revision": "b0308c018ef6ace74e0a5e39c537f79f06c0f2b4",
+  "builtAt": "2026-12-10T05:55:33.787Z",
+  "revision": "db8c6c43303839d87cdc6a4eb1acd01bf38d83ef",
   "workingTreeModified": true,
   "basePath": "/sasa-intelligence-lab",
   "note": "Build time is not a source observation or retrieval date. Source periods remain attached to each reading.",
-  "evidenceHash": "e5d3a16d453e8d0b6b8527209733a0ccce8d09b284e5acfb852bb5710d31074e",
+  "evidenceHash": "39593f4df10d9337feb050051d9643f92b78c6ea02f19f42b2cdd3a6163329e0",
   "sources": [
     {
       "path": "data/aggregates/bwg-reference-day.json",
@@ -396,8 +396,16 @@
       "sha256": "528a1124611038e6db4a5cf5a353a815d28019bb0fe5883c644dca507abe9f1d"
     },
     {
+      "path": "data/hero-dawn.json",
+      "sha256": "a526be2dfabaedee52fe8144797f4fb74e70059378bc61a31eb578eec12da893"
+    },
+    {
       "path": "data/large-retention-audit.json",
       "sha256": "52e9b850b1d103d07959f2666b662de84df6063be25cffe375aa203bbb8c1b0c"
+    },
+    {
+      "path": "data/raised-plate.json",
+      "sha256": "9467c28a37bfc2580c89fa7f84ae9b28f14203f96a3c283d4fa7052decadd6fb"
     },
     {
       "path": "data/retention-repairs/2026-09-14/compost_pits_api__district_name-Nellore.json",
