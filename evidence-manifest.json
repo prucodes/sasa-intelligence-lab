@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-10T23:49:17.446Z",
-  "revision": "6e44e87abf4c19f33cd8bb43f7952db230a02272",
+  "builtAt": "2026-12-14T02:48:14.628Z",
+  "revision": "20c538c1b47449fa4b20664267ffaedc8f8726e0",
   "workingTreeModified": true,
   "basePath": "/sasa-intelligence-lab",
   "note": "Build time is not a source observation or retrieval date. Source periods remain attached to each reading.",
-  "evidenceHash": "39593f4df10d9337feb050051d9643f92b78c6ea02f19f42b2cdd3a6163329e0",
+  "evidenceHash": "0723a1566a93e0b2dab1b395e57f0c44db4d59cd928132535ed83e513dd6bd0c",
   "sources": [
     {
       "path": "data/aggregates/bwg-reference-day.json",
@@ -404,8 +404,16 @@
       "sha256": "52e9b850b1d103d07959f2666b662de84df6063be25cffe375aa203bbb8c1b0c"
     },
     {
+      "path": "data/november-town-service.json",
+      "sha256": "bbc477499aa5bf4302d46c360a3fd05e57da05d1bac79735c64986bcc594a4ea"
+    },
+    {
       "path": "data/raised-plate.json",
       "sha256": "9467c28a37bfc2580c89fa7f84ae9b28f14203f96a3c283d4fa7052decadd6fb"
+    },
+    {
+      "path": "data/reconciled-rural-programmes.json",
+      "sha256": "4875e1695ebcdacf6153f64c9d0efc078dec3910a28156985b7d808991b26d72"
     },
     {
       "path": "data/retention-repairs/2026-09-14/compost_pits_api__district_name-Nellore.json",
@@ -438,6 +446,14 @@
     {
       "path": "data/retention-repairs/2026-09-14/soak_pits_api__district_name-Nellore.json",
       "sha256": "a208088336f567351e1f6cd8e68eb35f2fa684769a521c06ab381427ba4cd56a"
+    },
+    {
+      "path": "data/shared-report-intake.json",
+      "sha256": "2fd7a34e88696bed644f97cc11fd63ec587a0963d87af8ee9752630431b6d4a0"
+    },
+    {
+      "path": "data/shared-source-policy.json",
+      "sha256": "d93a20271bc62411bfcd07a9d95174d9040cd1dab24f34096c84d95c3d531651"
     },
     {
       "path": "data/snapshot-fingerprints.json",
