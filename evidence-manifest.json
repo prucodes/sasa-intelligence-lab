@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-14T02:51:34.073Z",
-  "revision": "614d16f88ce1f4348b80ad214620bef14679d429",
+  "builtAt": "2026-12-16T16:05:18.403Z",
+  "revision": "c34766eba4bb4f6c8c93f863bffbadf8508cb616",
   "workingTreeModified": false,
   "basePath": "/sasa-intelligence-lab",
   "note": "Build time is not a source observation or retrieval date. Source periods remain attached to each reading.",
-  "evidenceHash": "0723a1566a93e0b2dab1b395e57f0c44db4d59cd928132535ed83e513dd6bd0c",
+  "evidenceHash": "59d399e266a82774ca9f356e6dab19834f27f8b9469cf1649d25278bf1b85ca0",
   "sources": [
     {
       "path": "data/aggregates/bwg-reference-day.json",
@@ -30,6 +30,10 @@
     {
       "path": "data/aggregates/rural-cohort.json",
       "sha256": "73c74127380d9ab1ec91786ab6ceedb8661559435429c346cf84d9f14a751028"
+    },
+    {
+      "path": "data/aggregates/rural-gp-grade.json",
+      "sha256": "65716d9c61bd43b4c5af5dce264a02c9fd02fb7900228c308bce67a7b60ae3ba"
     },
     {
       "path": "data/aggregates/rural-swpc-districts.json",
@@ -413,7 +417,7 @@
     },
     {
       "path": "data/reconciled-rural-programmes.json",
-      "sha256": "4875e1695ebcdacf6153f64c9d0efc078dec3910a28156985b7d808991b26d72"
+      "sha256": "567c306ad93acab2a8696c50a3eaebe13855aa7e27a3ccd0d280af366a9127c9"
     },
     {
       "path": "data/retention-repairs/2026-09-14/compost_pits_api__district_name-Nellore.json",
